@@ -1,0 +1,2 @@
+# Implement graph rendering with GraphViz
+# dot /tmp/digraph.gv -Tsvg > /tmp/graph.svg

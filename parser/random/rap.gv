@@ -1,0 +1,128 @@
+strict digraph {
+    graph [bgcolor=black];
+    node [shape=none color=white fontcolor=white];
+    edge [color=white fontcolor=white];
+    rankdir=LR;
+
+
+    s0 [label=<
+<table border="1" cellborder="0" cellspacing="1">
+  <tr><td>S &rarr; .E$</td></tr>
+  <tr><td>E &rarr; .E+T</td></tr>
+  <tr><td>E &rarr; .E-T</td></tr>
+  <tr><td>E &rarr; .T</td></tr>
+  <tr><td>T &rarr; .(E)</td></tr>
+  <tr><td>T &rarr; .N</td></tr>
+  <tr><td>N &rarr; .0</td></tr>
+  <tr><td>N &rarr; .1</td></tr>
+</table>>];
+    s0 -> s1 [label="E"];
+    s0 -> s2 [label="T"];
+    s0 -> s3 [label="("];
+    s0 -> s10 [label="N"];
+    s0 -> s11 [label="0"];
+    s0 -> s12 [label="1"];
+
+    s1 [label=<
+<table border="1" cellborder="0" cellspacing="1">
+  <tr><td>S &rarr; E.$</td></tr>
+  <tr><td>E &rarr; E.+T</td></tr>
+  <tr><td>E &rarr; E.-T</td></tr>
+</table>>];
+    s1 -> accept
+    s1 -> s1 [label="E+T|E-T"];
+    s1 -> s7 [label="+"];
+    s1 -> s8 [label="-"];
+
+    s2 [label=<
+<table border="1" cellborder="0" cellspacing="1">
+  <tr><td>E &rarr; T.</td></tr>
+</table>>];
+
+    s3 [label=<
+<table border="1" cellborder="0" cellspacing="1">
+  <tr><td>T &rarr; (.E)</td></tr>
+  <tr><td>E &rarr; .E+T</td></tr>
+  <tr><td>E &rarr; .E-T</td></tr>
+  <tr><td>E &rarr; .T</td></tr>
+  <tr><td>T &rarr; .(E)</td></tr>
+  <tr><td>T &rarr; .N</td></tr>
+  <tr><td>N &rarr; .0</td></tr>
+  <tr><td>N &rarr; .1</td></tr>
+</table>>];
+    s3 -> s4 [label="E"];
+    s3 -> s2 [label="T"];
+    s3 -> s3 [label="("];
+    s3 -> s10 [label="N"];
+    s3 -> s11 [label="0"];
+    s3 -> s12 [label="1"];
+
+    s4 [label=<
+<table border="1" cellborder="0" cellspacing="1">
+  <tr><td>T &rarr; (E.)</td></tr>
+  <tr><td>E &rarr; E.+T</td></tr>
+  <tr><td>E &rarr; E.-T</td></tr>
+</table>>];
+    s4 -> s4 [label="E+T|E-T"];
+    s4 -> s9 [label=")"];
+    s4 -> s7 [label="+"];
+    s4 -> s8 [label="-"];
+
+    s5 [label=<
+<table border="1" cellborder="0" cellspacing="1">
+  <tr><td>E &rarr; E+T.</td></tr>
+</table>>];
+
+    s6 [label=<
+<table border="1" cellborder="0" cellspacing="1">
+  <tr><td>E &rarr; E-T.</td></tr>
+</table>>];
+
+    s7 [label=<
+<table border="1" cellborder="0" cellspacing="1">
+  <tr><td>E &rarr; E+.T</td></tr>
+  <tr><td>T &rarr; .(E)</td></tr>
+  <tr><td>T &rarr; .N</td></tr>
+  <tr><td>N &rarr; .0</td></tr>
+  <tr><td>N &rarr; .1</td></tr>
+</table>>];
+    s7 -> s5 [label="T"];
+    s7 -> s10 [label="N"];
+    s7 -> s3 [label="("];
+    s7 -> s11 [label="0"];
+    s7 -> s12 [label="1"];
+
+    s8 [label=<
+<table border="1" cellborder="0" cellspacing="1">
+  <tr><td>E &rarr; E-.T</td></tr>
+  <tr><td>T &rarr; .(E)</td></tr>
+  <tr><td>T &rarr; .N</td></tr>
+  <tr><td>N &rarr; .0</td></tr>
+  <tr><td>N &rarr; .1</td></tr>
+</table>>];
+    s8 -> s6 [label="T"];
+    s8 -> s10 [label="N"];
+    s8 -> s3 [label="("];
+    s8 -> s11 [label="0"];
+    s8 -> s12 [label="1"];
+
+    s9 [label=<
+<table border="1" cellborder="0" cellspacing="1">
+  <tr><td>T &rarr; (E).</td></tr>
+</table>>];
+
+    s10 [label=<
+<table border="1" cellborder="0" cellspacing="1">
+  <tr><td>T &rarr; N.</td></tr>
+</table>>];
+
+    s11 [label=<
+<table border="1" cellborder="0" cellspacing="1">
+  <tr><td>N &rarr; 0.</td></tr>
+</table>>];
+
+    s12 [label=<
+<table border="1" cellborder="0" cellspacing="1">
+  <tr><td>N &rarr; 1.</td></tr>
+</table>>];
+}

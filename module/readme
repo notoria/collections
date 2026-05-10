@@ -1,0 +1,8 @@
+# Module = { export, meta-predicate }
+# TODO: Name mangling.
+# '$''module''. ''predicate''.'(_, _).
+# abc:def(_, _). # 'abc'. 'def'. # '$''abc''. ''def''.'(_, _).
+
+# 'abc''. ''d':ef(_, _). # 'abc''. ''d'. 'ef' # '$''abc''. ''d''. ''ef''.'(_, _).
+
+# Module requires a lot of code transformation or JIT to be performant.

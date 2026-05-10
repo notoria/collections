@@ -1,0 +1,5 @@
+# C runtime: https://inferara.com/blog/c-runtime/
+# LLVM optimizer: https://llvm.org/docs/CommandGuide/opt.html
+
+# Add `#[unsafe(no_mangle)]` to the functions.
+# $ rustc main.rs --crate-type=lib --emit=llvm-ir

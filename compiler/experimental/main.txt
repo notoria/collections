@@ -1,0 +1,6 @@
+// type Option<T> = Some(T) | None;
+
+type Person = {
+    name: String,
+    address: String
+};

@@ -1,0 +1,3 @@
+# Source: https://en.wikipedia.org/wiki/Executable_and_Linkable_Format
+# e_shstrndx: https://stackoverflow.com/questions/24036413/understanding-section-headers-elf
+# Good to read: https://tuket.github.io/notes/asm/elf64_hello_world/

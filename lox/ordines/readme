@@ -1,0 +1,1 @@
+ordines -t halt -l test -g test | grep -E -B 1 failed

@@ -1,0 +1,47 @@
+// Comment
+
+// Type creation
+bool:: Forall T. T->T->T
+
+nat:: Forall T. (T->T)->T->T
+
+// Type assignment to term
+true: bool
+true = \\1
+
+false: bool
+// Term creation
+false = \\0
+
+d0: Forall A. A->A
+d0 = \0
+d1: Forall A. A->(Forall B. B->B)->A
+d1 = \\0[A->A]1
+// Forall A. A->A->(A->A->A)->A
+// Forall A. A->A->(Forall X. X->X->X)->A = Forall A. A->A->bool->A
+// d2: A->A->(A->A->A)->A
+d2: Forall A. A->A->bool->A
+d2 = \\\0[A->A->A]12
+not: bool->bool
+not = d2 true false
+// not: bool->bool
+// not = \0(false)(true)
+
+s: ((A->B->C)->(A->B)->A)->C
+s = \\\20(10)
+
+zero: nat
+zero = \\0
+
+succ: nat->nat
+succ = \\\1(210)
+
+one: nat
+one = succ zero
+// one = \\10
+
+add: nat->nat->nat
+add = \\\\31(210)
+
+mul: nat->nat->nat
+mul = \\\2(10)

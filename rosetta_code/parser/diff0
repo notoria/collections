@@ -1,0 +1,157 @@
+Warning: overwriting argv/1
+id("n")=int(12);id("result")=int(1);id("i")=int(1);while(id("i")=<id("n")){id("result")=id("result")*id("i");id("i")=id("i")+int(1);}print(id("result"));
+Tokens: [id("n"),=,int(12),;,id("result"),=,int(1),;,id("i"),=,int(1),;,while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;]
+shift: s([id("n")],[=,int(12),;,id("result"),=,int(1),;,id("i"),=,int(1),;,while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+shift: s([id("n"),=],[int(12),;,id("result"),=,int(1),;,id("i"),=,int(1),;,while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+shift: s([id("n"),=,int(12)],[;,id("result"),=,int(1),;,id("i"),=,int(1),;,while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([id("n"),=,primary(int(12))],[;,id("result"),=,int(1),;,id("i"),=,int(1),;,while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([id("n"),=,multiplication_expr(int(12))],[;,id("result"),=,int(1),;,id("i"),=,int(1),;,while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([id("n"),=,addition_expr(int(12))],[;,id("result"),=,int(1),;,id("i"),=,int(1),;,while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([id("n"),=,relational_expr(int(12))],[;,id("result"),=,int(1),;,id("i"),=,int(1),;,while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([id("n"),=,equality_expr(int(12))],[;,id("result"),=,int(1),;,id("i"),=,int(1),;,while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([id("n"),=,and_expr(int(12))],[;,id("result"),=,int(1),;,id("i"),=,int(1),;,while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([id("n"),=,expr(int(12))],[;,id("result"),=,int(1),;,id("i"),=,int(1),;,while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([id("n")=int(12)],[;,id("result"),=,int(1),;,id("i"),=,int(1),;,while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+shift: s([id("n")=int(12),;],[id("result"),=,int(1),;,id("i"),=,int(1),;,while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+[print_here,id("n")=int(12)]
+reduce: s([seq(;,id("n")=int(12))],[id("result"),=,int(1),;,id("i"),=,int(1),;,while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+shift: s([seq(;,id("n")=int(12)),id("result")],[=,int(1),;,id("i"),=,int(1),;,while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+shift: s([seq(;,id("n")=int(12)),id("result"),=],[int(1),;,id("i"),=,int(1),;,while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+shift: s([seq(;,id("n")=int(12)),id("result"),=,int(1)],[;,id("i"),=,int(1),;,while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(;,id("n")=int(12)),id("result"),=,primary(int(1))],[;,id("i"),=,int(1),;,while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(;,id("n")=int(12)),id("result"),=,multiplication_expr(int(1))],[;,id("i"),=,int(1),;,while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(;,id("n")=int(12)),id("result"),=,addition_expr(int(1))],[;,id("i"),=,int(1),;,while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(;,id("n")=int(12)),id("result"),=,relational_expr(int(1))],[;,id("i"),=,int(1),;,while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(;,id("n")=int(12)),id("result"),=,equality_expr(int(1))],[;,id("i"),=,int(1),;,while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(;,id("n")=int(12)),id("result"),=,and_expr(int(1))],[;,id("i"),=,int(1),;,while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(;,id("n")=int(12)),id("result"),=,expr(int(1))],[;,id("i"),=,int(1),;,while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(;,id("n")=int(12)),id("result")=int(1)],[;,id("i"),=,int(1),;,while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+shift: s([seq(;,id("n")=int(12)),id("result")=int(1),;],[id("i"),=,int(1),;,while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+[seq,merge,[seq(;,id("n")=int(12)),id("result")=int(1)]]
+reduce: s([seq(seq(;,id("n")=int(12)),id("result")=int(1))],[id("i"),=,int(1),;,while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+shift: s([seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")],[=,int(1),;,while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+shift: s([seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i"),=],[int(1),;,while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+shift: s([seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i"),=,int(1)],[;,while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i"),=,primary(int(1))],[;,while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i"),=,multiplication_expr(int(1))],[;,while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i"),=,addition_expr(int(1))],[;,while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i"),=,relational_expr(int(1))],[;,while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i"),=,equality_expr(int(1))],[;,while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i"),=,and_expr(int(1))],[;,while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i"),=,expr(int(1))],[;,while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)],[;,while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+shift: s([seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1),;],[while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+[seq,merge,[seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)]]
+reduce: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1))],[while,'(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+shift: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while],['(',id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+shift: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while,'('],[id("i"),=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+shift: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while,'(',id("i")],[=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while,'(',primary(id("i"))],[=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while,'(',multiplication_expr(id("i"))],[=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while,'(',addition_expr(id("i"))],[=<,id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+shift: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while,'(',addition_expr(id("i")),=<],[id("n"),')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+shift: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while,'(',addition_expr(id("i")),=<,id("n")],[')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while,'(',addition_expr(id("i")),=<,primary(id("n"))],[')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while,'(',addition_expr(id("i")),=<,multiplication_expr(id("n"))],[')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while,'(',addition_expr(id("i")),=<,addition_expr(id("n"))],[')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while,'(',relational_expr(id("i")=<id("n"))],[')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while,'(',equality_expr(id("i")=<id("n"))],[')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while,'(',and_expr(id("i")=<id("n"))],[')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while,'(',expr(id("i")=<id("n"))],[')','{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+shift: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while,'(',expr(id("i")=<id("n")),')'],['{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n"))],['{',id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+shift: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n")),'{'],[id("result"),=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+shift: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n")),'{',id("result")],[=,id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+shift: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n")),'{',id("result"),=],[id("result"),*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+shift: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n")),'{',id("result"),=,id("result")],[*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n")),'{',id("result"),=,primary(id("result"))],[*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n")),'{',id("result"),=,multiplication_expr(id("result"))],[*,id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+shift: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n")),'{',id("result"),=,multiplication_expr(id("result")),*],[id("i"),;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+shift: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n")),'{',id("result"),=,multiplication_expr(id("result")),*,id("i")],[;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n")),'{',id("result"),=,multiplication_expr(id("result")),*,primary(id("i"))],[;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n")),'{',id("result"),=,multiplication_expr(id("result")*id("i"))],[;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n")),'{',id("result"),=,addition_expr(id("result")*id("i"))],[;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n")),'{',id("result"),=,relational_expr(id("result")*id("i"))],[;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n")),'{',id("result"),=,equality_expr(id("result")*id("i"))],[;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n")),'{',id("result"),=,and_expr(id("result")*id("i"))],[;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n")),'{',id("result"),=,expr(id("result")*id("i"))],[;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n")),'{',id("result")=id("result")*id("i")],[;,id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+shift: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n")),'{',id("result")=id("result")*id("i"),;],[id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+[print_here,id("result")=id("result")*id("i")]
+reduce: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n")),'{',seq(;,id("result")=id("result")*id("i"))],[id("i"),=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+shift: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n")),'{',seq(;,id("result")=id("result")*id("i")),id("i")],[=,id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+shift: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n")),'{',seq(;,id("result")=id("result")*id("i")),id("i"),=],[id("i"),+,int(1),;,'}',print,'(',id("result"),')',;])
+shift: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n")),'{',seq(;,id("result")=id("result")*id("i")),id("i"),=,id("i")],[+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n")),'{',seq(;,id("result")=id("result")*id("i")),id("i"),=,primary(id("i"))],[+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n")),'{',seq(;,id("result")=id("result")*id("i")),id("i"),=,multiplication_expr(id("i"))],[+,int(1),;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n")),'{',seq(;,id("result")=id("result")*id("i")),id("i"),=,addition_expr(id("i"))],[+,int(1),;,'}',print,'(',id("result"),')',;])
+shift: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n")),'{',seq(;,id("result")=id("result")*id("i")),id("i"),=,addition_expr(id("i")),+],[int(1),;,'}',print,'(',id("result"),')',;])
+shift: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n")),'{',seq(;,id("result")=id("result")*id("i")),id("i"),=,addition_expr(id("i")),+,int(1)],[;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n")),'{',seq(;,id("result")=id("result")*id("i")),id("i"),=,addition_expr(id("i")),+,primary(int(1))],[;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n")),'{',seq(;,id("result")=id("result")*id("i")),id("i"),=,addition_expr(id("i")),+,multiplication_expr(int(1))],[;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n")),'{',seq(;,id("result")=id("result")*id("i")),id("i"),=,addition_expr(id("i")+int(1))],[;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n")),'{',seq(;,id("result")=id("result")*id("i")),id("i"),=,relational_expr(id("i")+int(1))],[;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n")),'{',seq(;,id("result")=id("result")*id("i")),id("i"),=,equality_expr(id("i")+int(1))],[;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n")),'{',seq(;,id("result")=id("result")*id("i")),id("i"),=,and_expr(id("i")+int(1))],[;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n")),'{',seq(;,id("result")=id("result")*id("i")),id("i"),=,expr(id("i")+int(1))],[;,'}',print,'(',id("result"),')',;])
+reduce: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n")),'{',seq(;,id("result")=id("result")*id("i")),id("i")=id("i")+int(1)],[;,'}',print,'(',id("result"),')',;])
+shift: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n")),'{',seq(;,id("result")=id("result")*id("i")),id("i")=id("i")+int(1),;],['}',print,'(',id("result"),')',;])
+[seq,merge,[seq(;,id("result")=id("result")*id("i")),id("i")=id("i")+int(1)]]
+reduce: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n")),'{',seq(seq(;,id("result")=id("result")*id("i")),id("i")=id("i")+int(1))],['}',print,'(',id("result"),')',;])
+shift: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n")),'{',seq(seq(;,id("result")=id("result")*id("i")),id("i")=id("i")+int(1)),'}'],[print,'(',id("result"),')',;])
+reduce: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n")),seq(seq(;,id("result")=id("result")*id("i")),id("i")=id("i")+int(1))],[print,'(',id("result"),')',;])
+reduce: s([seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n"),seq(seq(;,id("result")=id("result")*id("i")),id("i")=id("i")+int(1)))],[print,'(',id("result"),')',;])
+[seq,merge2,[seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n"),seq(seq(;,id("result")=id("result")*id("i")),id("i")=id("i")+int(1)))]]
+reduce: s([seq(seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n"),seq(seq(;,id("result")=id("result")*id("i")),id("i")=id("i")+int(1))))],[print,'(',id("result"),')',;])
+shift: s([seq(seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n"),seq(seq(;,id("result")=id("result")*id("i")),id("i")=id("i")+int(1)))),print],['(',id("result"),')',;])
+shift: s([seq(seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n"),seq(seq(;,id("result")=id("result")*id("i")),id("i")=id("i")+int(1)))),print,'('],[id("result"),')',;])
+shift: s([seq(seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n"),seq(seq(;,id("result")=id("result")*id("i")),id("i")=id("i")+int(1)))),print,'(',id("result")],");")
+reduce: s([seq(seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n"),seq(seq(;,id("result")=id("result")*id("i")),id("i")=id("i")+int(1)))),print,'(',primary(id("result"))],");")
+reduce: s([seq(seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n"),seq(seq(;,id("result")=id("result")*id("i")),id("i")=id("i")+int(1)))),print,'(',multiplication_expr(id("result"))],");")
+reduce: s([seq(seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n"),seq(seq(;,id("result")=id("result")*id("i")),id("i")=id("i")+int(1)))),print,'(',addition_expr(id("result"))],");")
+reduce: s([seq(seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n"),seq(seq(;,id("result")=id("result")*id("i")),id("i")=id("i")+int(1)))),print,'(',relational_expr(id("result"))],");")
+reduce: s([seq(seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n"),seq(seq(;,id("result")=id("result")*id("i")),id("i")=id("i")+int(1)))),print,'(',equality_expr(id("result"))],");")
+reduce: s([seq(seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n"),seq(seq(;,id("result")=id("result")*id("i")),id("i")=id("i")+int(1)))),print,'(',and_expr(id("result"))],");")
+reduce: s([seq(seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n"),seq(seq(;,id("result")=id("result")*id("i")),id("i")=id("i")+int(1)))),print,'(',expr(id("result"))],");")
+reduce: s([seq(seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n"),seq(seq(;,id("result")=id("result")*id("i")),id("i")=id("i")+int(1)))),prt_list0([expr(id("result"))])],");")
+shift: s([seq(seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n"),seq(seq(;,id("result")=id("result")*id("i")),id("i")=id("i")+int(1)))),prt_list0([expr(id("result"))]),')'],";")
+reduce: s([seq(seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n"),seq(seq(;,id("result")=id("result")*id("i")),id("i")=id("i")+int(1)))),print(prti(id("result"),;))],";")
+shift: s([seq(seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n"),seq(seq(;,id("result")=id("result")*id("i")),id("i")=id("i")+int(1)))),print(prti(id("result"),;)),;],[])
+[seq,merge,[seq(seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n"),seq(seq(;,id("result")=id("result")*id("i")),id("i")=id("i")+int(1)))),print(prti(id("result"),;))]]
+reduce: s([seq(seq(seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n"),seq(seq(;,id("result")=id("result")*id("i")),id("i")=id("i")+int(1)))),prti(id("result"),;))],[])
+AST: seq(seq(seq(seq(seq(;,id("n")=int(12)),id("result")=int(1)),id("i")=int(1)),while(id("i")=<id("n"),seq(seq(;,id("result")=id("result")*id("i")),id("i")=id("i")+int(1)))),prti(id("result"),;))
+Sequence
+Sequence
+Sequence
+Sequence
+Sequence
+;
+Assign
+Identifier n
+Integer 12
+Assign
+Identifier result
+Integer 1
+Assign
+Identifier i
+Integer 1
+While
+LessEqual
+Identifier i
+Identifier n
+Sequence
+Sequence
+;
+Assign
+Identifier result
+Multiply
+Identifier result
+Identifier i
+Assign
+Identifier i
+Add
+Identifier i
+Integer 1
+Prti
+Identifier result
+;

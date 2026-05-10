@@ -1,0 +1,27 @@
+scoped_use_list(
+    path:crate,
+    list:use_list(
+        identifier,
+        scoped_use_list(
+            path:identifier,
+            list:use_list(
+                identifier,
+                identifier,
+                identifier,
+                identifier
+            )
+        ),
+        identifier,
+        scoped_use_list(
+            path:identifier,
+            list:use_list(
+                self,
+                identifier
+            )
+        ),
+        scoped_identifier(
+            path:identifier,
+            name:identifier
+        )
+    )
+).

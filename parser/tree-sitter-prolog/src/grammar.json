@@ -1,0 +1,266 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/grammar.schema.json",
+  "name": "prolog",
+  "rules": {
+    "source_file": {
+      "type": "REPEAT",
+      "content": {
+        "type": "CHOICE",
+        "members": [
+          {
+            "type": "SYMBOL",
+            "name": "comment"
+          },
+          {
+            "type": "SYMBOL",
+            "name": "name"
+          },
+          {
+            "type": "SYMBOL",
+            "name": "variable"
+          },
+          {
+            "type": "SYMBOL",
+            "name": "number"
+          },
+          {
+            "type": "SYMBOL",
+            "name": "double_quoted"
+          },
+          {
+            "type": "SYMBOL",
+            "name": "back_quoted"
+          },
+          {
+            "type": "SYMBOL",
+            "name": "parentheses"
+          },
+          {
+            "type": "SYMBOL",
+            "name": "brackets"
+          },
+          {
+            "type": "SYMBOL",
+            "name": "braces"
+          },
+          {
+            "type": "SYMBOL",
+            "name": "ht_sep"
+          },
+          {
+            "type": "SYMBOL",
+            "name": "comma"
+          },
+          {
+            "type": "SYMBOL",
+            "name": "end"
+          }
+        ]
+      }
+    },
+    "comment": {
+      "type": "CHOICE",
+      "members": [
+        {
+          "type": "SYMBOL",
+          "name": "single_line"
+        },
+        {
+          "type": "SYMBOL",
+          "name": "bracketed"
+        }
+      ]
+    },
+    "name": {
+      "type": "CHOICE",
+      "members": [
+        {
+          "type": "SYMBOL",
+          "name": "letter_digit"
+        },
+        {
+          "type": "SYMBOL",
+          "name": "graphic"
+        },
+        {
+          "type": "SYMBOL",
+          "name": "quoted"
+        },
+        {
+          "type": "SYMBOL",
+          "name": "semicolon"
+        },
+        {
+          "type": "SYMBOL",
+          "name": "cut"
+        }
+      ]
+    },
+    "variable": {
+      "type": "CHOICE",
+      "members": [
+        {
+          "type": "SYMBOL",
+          "name": "named"
+        },
+        {
+          "type": "SYMBOL",
+          "name": "anonymous"
+        }
+      ]
+    },
+    "number": {
+      "type": "CHOICE",
+      "members": [
+        {
+          "type": "SYMBOL",
+          "name": "float"
+        },
+        {
+          "type": "SYMBOL",
+          "name": "integer"
+        }
+      ]
+    },
+    "parentheses": {
+      "type": "CHOICE",
+      "members": [
+        {
+          "type": "SYMBOL",
+          "name": "open"
+        },
+        {
+          "type": "SYMBOL",
+          "name": "close"
+        }
+      ]
+    },
+    "brackets": {
+      "type": "CHOICE",
+      "members": [
+        {
+          "type": "SYMBOL",
+          "name": "open_list"
+        },
+        {
+          "type": "SYMBOL",
+          "name": "close_list"
+        }
+      ]
+    },
+    "braces": {
+      "type": "CHOICE",
+      "members": [
+        {
+          "type": "SYMBOL",
+          "name": "open_curly"
+        },
+        {
+          "type": "SYMBOL",
+          "name": "close_curly"
+        }
+      ]
+    }
+  },
+  "extras": [
+    {
+      "type": "PATTERN",
+      "value": "\\s"
+    }
+  ],
+  "conflicts": [],
+  "precedences": [],
+  "externals": [
+    {
+      "type": "SYMBOL",
+      "name": "single_line"
+    },
+    {
+      "type": "SYMBOL",
+      "name": "bracketed"
+    },
+    {
+      "type": "SYMBOL",
+      "name": "letter_digit"
+    },
+    {
+      "type": "SYMBOL",
+      "name": "graphic"
+    },
+    {
+      "type": "SYMBOL",
+      "name": "quoted"
+    },
+    {
+      "type": "SYMBOL",
+      "name": "semicolon"
+    },
+    {
+      "type": "SYMBOL",
+      "name": "cut"
+    },
+    {
+      "type": "SYMBOL",
+      "name": "anonymous"
+    },
+    {
+      "type": "SYMBOL",
+      "name": "named"
+    },
+    {
+      "type": "SYMBOL",
+      "name": "float"
+    },
+    {
+      "type": "SYMBOL",
+      "name": "integer"
+    },
+    {
+      "type": "SYMBOL",
+      "name": "double_quoted"
+    },
+    {
+      "type": "SYMBOL",
+      "name": "back_quoted"
+    },
+    {
+      "type": "SYMBOL",
+      "name": "open"
+    },
+    {
+      "type": "SYMBOL",
+      "name": "close"
+    },
+    {
+      "type": "SYMBOL",
+      "name": "open_list"
+    },
+    {
+      "type": "SYMBOL",
+      "name": "close_list"
+    },
+    {
+      "type": "SYMBOL",
+      "name": "open_curly"
+    },
+    {
+      "type": "SYMBOL",
+      "name": "close_curly"
+    },
+    {
+      "type": "SYMBOL",
+      "name": "ht_sep"
+    },
+    {
+      "type": "SYMBOL",
+      "name": "comma"
+    },
+    {
+      "type": "SYMBOL",
+      "name": "end"
+    }
+  ],
+  "inline": [],
+  "supertypes": [],
+  "reserved": {}
+}

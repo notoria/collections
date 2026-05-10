@@ -1,0 +1,9 @@
+%
+
+mi(true).
+mi(false) :- false.
+mi((G0,G)) :- mi(G0), mi(G).
+mi(p(a)).
+mi(p(b)).
+mi(element([E|_],E)).
+mi(element([_|Es],E)) :- mi(element(Es,E)).

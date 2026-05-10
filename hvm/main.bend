@@ -1,0 +1,26 @@
+# zero = λf λx x
+# succ = λn λf λx (f (n f x))
+# one = (succ zero)
+# two = (succ one)
+# 
+# Y = λf ((λx (x x))(λx (f (x x))))
+# constant_two = λx (+ 1 1)
+# id = λx x
+# iid = λx λy y
+# Main = (λa (λb a a) λc (λd c c))
+# Main = λa λb λc λd (λe d λe (c e))
+# Main = (λa (λb b λb a) λa a λa a)
+# Main = λa (λb (b (b a)) λb (λc b b))
+# Main = λa λb (λc (c b (a c)) λc c)
+# Main = λa λb (λc (c b (a c)) λc (λd c c))
+# Main = λa λb (λc b λc (a c))
+# Main = λa λb (λc b (a λc c))
+# Main = λa (λb b λb (b (b a)))
+# Main = λa λb (λc (c (c b)) (a b))
+# Main = λa (λb (b (a b)) λb λc b)
+# Main = λa (λb a λb b)
+# Main = λa λb (λc (c (b c)) λc (a c))
+# Main = λa (λb (λc b b) λb (b (a b)))
+# Main = λa λb (λc b (a λc c))
+Main = λa (λb (b (a b)) λb (λc b b)) # Crash
+# Main = λa (λb (b (b a)) λb (λc b b)) # Error

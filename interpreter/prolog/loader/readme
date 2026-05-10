@@ -1,0 +1,4 @@
+# git clone https://github.com/notoria/clpz -b experimental env
+
+$ RUST_LOG=warn =time -p ordines -t halt -l mi -g start
+:- include("env/ordines/z").

@@ -1,0 +1,8 @@
+# Observation:
+The first version in `bf.pl` is faster than the second version `brainf.pl`.
+This is probably due to `skip_loop_instructions//1`.
+
+A tree helps in the execution.
+
+# TODO
+Make it purer?

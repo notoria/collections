@@ -1,0 +1,15 @@
+// Source: https://stackoverflow.com/questions/48266439/getting-graphviz-to-eliminate-identical-duplicate-edges
+
+strict graph G {
+    graph [bgcolor=black];
+    node [color=white fontcolor=white];
+    edge [color=white];
+    // {Unknown(14): {Known(X(0)), Unknown(13), Unknown(9), Unknown(3), Unknown(7), Known(X(1))}, Unknown(7): {Known(X(1)), Known(X(0)), Unknown(13), Unknown(9), Unknown(3), Unknown(11), Unknown(14)}, Unknown(11): {Known(X(0)), Unknown(3), Unknown(7), Unknown(9), Unknown(13)}, Unknown(9): {Unknown(3), Known(X(0)), Unknown(13), Unknown(7), Unknown(11), Unknown(14)}, Unknown(13): {Unknown(7), Unknown(14), Unknown(11), Unknown(9), Known(X(0)), Unknown(3)}, Unknown(3): {Unknown(9), Unknown(11), Known(X(2)), Known(X(1)), Unknown(13), Known(X(0)), Unknown(7), Unknown(14), Known(X(3))}}
+
+    14 -- {13 9 3 7}
+    7 -- {13 9 3 11 14}
+    11 -- {3 7 9 13}
+    9 -- {3 13 7 11 14}
+    13 -- {7 14 11 9 3}
+    3 -- {9 11 13 7 14}
+}

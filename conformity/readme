@@ -1,0 +1,1 @@
+cat conformity.html | grep -E '<td><a name="[0-9]+">[0-9]+</a></td><td>' | sed -e 's/<td><a name="[0\-9]*">[0\-9]*<\/a><\/td><td> *//g' | head -n+344 | less

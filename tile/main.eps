@@ -1,0 +1,37 @@
+%!PS-Adobe-3.0 EPSF-3.0
+%%BoundingBox: 0 0 11 11
+%%BeginProlog
+
+/tri {
+    % x_0 y_0 x_1 y_1 x_2 y_2
+    newpath
+    moveto
+    lineto
+    lineto
+    closepath
+    % r g b
+    gsave
+    setrgbcolor
+    fill
+    grestore
+} bind def
+
+/phi {
+    5 sqrt 1 add 2 div
+} bind def
+
+% -g600x600
+/s 450 def
+%%EndProlog
+
+s s scale
+1 s div setlinewidth
+
+0.0 0.5 1.0 % RGB
+1.00 0.75 % p_2
+1.00 0.25 % p_1
+0.00 0.50 % p_0
+tri
+
+showpage
+% %%EOF

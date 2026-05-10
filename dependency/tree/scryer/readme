@@ -1,0 +1,2 @@
+# TODO: Implement the callgraph for Prolog code.
+# Length statistics: grep -rI label digraph.gv | cut -d' ' -f6 | sed -e 's/\[label="(*//g' -e 's/)*\/.*$//g' | sort -u | awk '{ print length($0) " " $0 };' | sort -k1 -n

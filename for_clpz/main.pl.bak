@@ -1,0 +1,13 @@
+:- use_module(library(lists)).
+
+writeln(X) :-
+    write(X), nl.
+
+tree(Ps, Ts) :-
+    reverse(Ps, RevPs),
+    tree_(RevPs, [node(true)], Ts).
+
+tree_([], Ts, Ts).
+tree_([P|RevPs], Ts0, Ts) :-
+    Node =.. [node, P|Ts0],
+    tree_(RevPs, [Node|Ts0], Ts).

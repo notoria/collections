@@ -1,0 +1,6 @@
+# TODO
+Write the library to handle directed graph.
+# What is a digraph? Representation:
+g(Vertices, Edges)
+g(VertexVertices) % Having all Vertices might be more work.
+g(AllVertices, VertexVertices)

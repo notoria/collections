@@ -1,0 +1,2 @@
+# run
+valgrind --tool=callgrind --cache-sim=yes --branch-sim=yes --dump-instr=yes --collect-jumps=yes ordines -t halt -l bench -g test

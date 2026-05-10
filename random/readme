@@ -1,0 +1,2 @@
+rustc -O jsf.rs
+rustc -O xoshiro256plusplus.rs

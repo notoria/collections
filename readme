@@ -1,0 +1,13 @@
+# Questions:
+# Do you think we should raise an exception here, or just let the predicate fail?
+#
+# Good to read:
+# SWI-Prolog:
+# https://www.swi-prolog.org/FAQ/ToplevelMode.html
+# Guidelines:
+# https://arxiv.org/pdf/0911.2899.pdf
+# Some challenges
+# https://www.reddit.com/r/prolog/
+# How/When to use cut:
+# https://stackoverflow.com/questions/14541164/knowing-when-to-use-cut-in-prolog
+# https://en.wikibooks.org/wiki/Prolog/Cuts_and_Negation

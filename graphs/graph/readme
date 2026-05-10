@@ -1,0 +1,4 @@
+# TODO
+Write the library to handle undirected graph.
+# What is a digraph? Representation:
+g(Vertices, Edges) % Edges = [V0-V1|Edges0], V0 @< V1
